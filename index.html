@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>儿童英语动画刷片路线</title>
+    <meta name="description" content="每天 10 分钟，不做题、不背单词，只看英文动画。">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="hero">
+      <div class="page-shell hero__inner">
+        <p class="eyebrow">给家里小朋友的英文动画路线</p>
+        <h1>儿童英语动画刷片路线</h1>
+        <p class="subtitle">每天 10 分钟，不做题、不背单词，只看英文动画。</p>
+        <div class="hero-tags" aria-label="核心提醒">
+          <span>每天 10 分钟</span>
+          <span>不做练习</span>
+          <span>看完一部再下一部</span>
+          <span>可以重复看</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <section class="intro-panel" aria-labelledby="intro-title">
+        <h2 id="intro-title">核心理念</h2>
+        <p>
+          这条路线给家里小朋友用。前期不要把它当成“学英语”，先把英语变成一种熟悉的声音。孩子能看懂多少算多少，不用暂停解释，不用要求复述。每天看 10 分钟，刷完一部再换下一部。小孩愿意重复看同一集，也很好，因为熟悉感会让语言慢慢沉进去。
+        </p>
+      </section>
+
+      <section class="estimate-grid" aria-label="进度估算">
+        <article>
+          <strong>前 6 步</strong>
+          <span>大约 1 年 9 个月</span>
+        </article>
+        <article>
+          <strong>加上后续动画</strong>
+          <span>大约 3 年半左右</span>
+        </article>
+        <p>这是按每天 10 分钟粗略估算，孩子喜欢重复看很正常。</p>
+      </section>
+
+      <section class="controls" aria-label="路线筛选和操作">
+        <div>
+          <p class="control-label">按年龄段筛选</p>
+          <div class="filter-buttons" id="filterButtons"></div>
+        </div>
+        <div class="bulk-actions">
+          <button type="button" class="button button--secondary" id="expandAllButton">展开全部</button>
+          <button type="button" class="button button--secondary" id="collapseAllButton">收起全部</button>
+          <button type="button" class="button button--primary" id="copyAllButton">复制全部路线</button>
+        </div>
+      </section>
+
+      <div id="routeSections" class="route-sections" aria-live="polite"></div>
+
+      <section class="guide-section" aria-labelledby="parent-guide-title">
+        <h2 id="parent-guide-title">家长使用方法</h2>
+        <p>
+          每天选一个固定时间，比如晚饭后、洗澡前、睡前都可以。一次 10 分钟就够。不要考孩子，不要问“你听懂了吗”，也不要要求跟读。她愿意看，就让她看；她愿意重复同一集，也很好。前期的目标只是让英语声音变熟。时间久了，孩子会慢慢记住角色、场景、语气和常用句子。
+        </p>
+      </section>
+
+      <section class="avoid-section" aria-labelledby="avoid-title">
+        <h2 id="avoid-title">不建议做的事</h2>
+        <ul>
+          <li>不要边看边翻译每一句</li>
+          <li>不要看完就提问考试</li>
+          <li>不要今天佩奇、明天神通、后天真人剧，跳太快</li>
+          <li>不要嫌简单，低龄内容的重复输入很有价值</li>
+        </ul>
+      </section>
+
+      <section class="family-note" aria-labelledby="family-note-title">
+        <h2 id="family-note-title">给家里人的一句话</h2>
+        <p>
+          这不是英语课，就是每天陪孩子看一点英文动画。看得懂多少都没关系，坚持时间长了，英语会从陌生声音慢慢变成熟悉声音。
+        </p>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
