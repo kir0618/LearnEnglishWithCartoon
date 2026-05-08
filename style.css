@@ -310,8 +310,14 @@ h1 {
 
 .cover img {
   width: 100%;
+  min-height: 168px;
   height: 100%;
+  aspect-ratio: 16 / 10;
   object-fit: cover;
+}
+
+.cover--image {
+  padding: 0;
 }
 
 .cover__placeholder {

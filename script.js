@@ -19,8 +19,8 @@ const ROUTE_SECTIONS = [
         name: "嗨！道奇",
         englishName: "Hey Duggee",
         age: "2～4 岁",
-        // 后续可把 cover 替换为 B 站封面图片 URL，例如 "https://...jpg"。
-        cover: "",
+        // 封面直接引用 B 站页面元数据里的图片 URL，不在本项目里存储图片。
+        cover: "https://i0.hdslb.com/bfs/bangumi/image/262d0f0d422dba9bcbeb5550cd070c2d18ff3f47.png",
         reason: "每集短，节奏温和，句子简单，重复多，适合低龄孩子磨耳朵。",
         order: ["第一季", "第二季", "第三季", "第四季", "第五季上", "第五季下"],
         links: [
@@ -38,7 +38,7 @@ const ROUTE_SECTIONS = [
         name: "小猪佩奇",
         englishName: "Peppa Pig 英文版",
         age: "2～4 岁",
-        cover: "",
+        cover: "https://i0.hdslb.com/bfs/bangumi/image/e392f45420e358b7c5ce05e72eeaf5f6d09e11d2.jpg",
         reason: "生活场景多，孩子容易靠画面猜意思，适合长期反复看。",
         order: ["第一季英文版", "第二季英文版", "第三季英文版", "第五季英文版", "第七季英文版", "第八季英文版", "第十季英文版", "第十一季英文版"],
         links: [
@@ -65,7 +65,7 @@ const ROUTE_SECTIONS = [
         name: "布鲁伊",
         englishName: "Bluey",
         age: "4～8 岁",
-        cover: "",
+        cover: "https://i0.hdslb.com/bfs/bangumi/image/00c61f606e5b1d372f41614d9a161dfa82822e92.jpg",
         reason: "家庭互动真实，情绪表达丰富，比小猪佩奇更自然、更耐看。",
         order: ["第一季", "第二季", "第三季", "迷你剧第一季"],
         links: [
@@ -88,7 +88,7 @@ const ROUTE_SECTIONS = [
         name: "海底小纵队",
         englishName: "Octonauts 英文版",
         age: "6～10 岁",
-        cover: "",
+        cover: "https://i0.hdslb.com/bfs/bangumi/image/54b5e45006cc551ac11784b57af0fc612cbb8181.jpg",
         reason: "海洋、动物、救援、探险主题多，开始进入知识型英语输入。",
         order: ["第九季英文版", "第十季英文版"],
         links: [
@@ -102,7 +102,7 @@ const ROUTE_SECTIONS = [
         name: "睡衣小英雄",
         englishName: "PJ Masks 英文版",
         age: "6～10 岁",
-        cover: "",
+        cover: "https://i0.hdslb.com/bfs/bangumi/image/cd05ef79bcfde74c0005d60e7cb32741fd788108.png",
         reason: "适合喜欢英雄、冒险、变身、打怪的小孩，剧情更有动作感。",
         order: ["第五季英文版"],
         links: [
@@ -115,7 +115,7 @@ const ROUTE_SECTIONS = [
         name: "鼠来宝",
         englishName: "Alvin and the Chipmunks 英文版",
         age: "6～10 岁",
-        cover: "",
+        cover: "https://i0.hdslb.com/bfs/bangumi/image/e2425e06a06781ce1fffb6f19e709ac4eda3f7ad.jpg",
         reason: "适合小学阶段，台词更快，音乐、搞笑和日常冲突更多。",
         order: ["第三季英文版"],
         links: [
@@ -135,7 +135,7 @@ const ROUTE_SECTIONS = [
         name: "降世神通：最后的气宗",
         englishName: "Avatar: The Last Airbender",
         age: "8～12 岁",
-        cover: "",
+        cover: "https://i0.hdslb.com/bfs/bangumi/image/065a6a62fd69abd2712ab65bcad5a1869da74efb.png",
         reason: "剧情强，人物成长好，世界观完整，适合从儿童动画过渡到青少年剧情动画。",
         order: ["第一季", "第二季", "第三季"],
         links: [
@@ -150,7 +150,7 @@ const ROUTE_SECTIONS = [
         name: "海绵宝宝",
         englishName: "SpongeBob SquarePants",
         age: "8～12 岁",
-        cover: "",
+        cover: "https://i0.hdslb.com/bfs/bangumi/image/fa3b505694f6960e727a4660dde6dec38a9a7bf2.png",
         reason: "量大，搞笑，语气夸张，适合小学中高年级以后看。",
         order: ["第一季到第九季"],
         links: [
@@ -172,7 +172,7 @@ const ROUTE_SECTIONS = [
         name: "新猫和老鼠",
         englishName: "The Tom and Jerry Show",
         age: "9～13 岁",
-        cover: "",
+        cover: "https://i0.hdslb.com/bfs/bangumi/image/f7dd7967c83562f596cabb7e14f1c3caee88b86a.jpg",
         reason: "轻松、搞笑、容易看，但对白相对少，适合当放松补充。",
         order: ["第一季", "第二季", "第四季"],
         links: [
@@ -195,7 +195,7 @@ const ROUTE_SECTIONS = [
         name: "飞天小女警",
         englishName: "The Powerpuff Girls",
         age: "10～15 岁",
-        cover: "",
+        cover: "https://i0.hdslb.com/bfs/bangumi/image/2648f2da00e84764e8962174913d875a02095830.png",
         reason: "节奏更快，台词和笑点更多，适合小学高年级到初中。",
         order: ["第一季", "第四季", "第六季"],
         links: [
@@ -210,7 +210,7 @@ const ROUTE_SECTIONS = [
         name: "忍者龟",
         englishName: "Teenage Mutant Ninja Turtles",
         age: "10～15 岁",
-        cover: "",
+        cover: "https://i0.hdslb.com/bfs/bangumi/image/ea96522591002e47e47d37c7bb9a6b9be2de4cd5.png",
         reason: "动作、团队、冒险、英雄感更强，适合喜欢战斗剧情的小孩。",
         order: ["第一季", "第五季"],
         links: [
@@ -339,6 +339,10 @@ function renderCard(cartoon) {
       `).join("")
     : "<p class=\"time-note\">这里先不放链接，长大后按兴趣自行搜索正版资源。</p>";
 
+  const openButtonHtml = cartoon.links.length
+    ? `<button type="button" class="button button--ghost" data-action="open" data-id="${cartoon.id}">打开 B 站</button>`
+    : "";
+
   const coverHtml = cartoon.cover
     ? `<img src="${cartoon.cover}" alt="${cartoon.name} 封面">`
     : `<div class="cover__placeholder"><strong>${cartoon.name}</strong><span>${cartoon.englishName}</span></div>`;
@@ -347,7 +351,7 @@ function renderCard(cartoon) {
     <article class="cartoon-card${isExpanded ? " is-expanded" : ""}${isWatched ? " is-watched" : ""}" data-card-id="${cartoon.id}">
       <span class="watched-badge">已看</span>
       <div class="card-layout">
-        <div class="cover">${coverHtml}</div>
+        <div class="cover${cartoon.cover ? " cover--image" : ""}">${coverHtml}</div>
         <div class="card-body">
           <div class="card-title-row">
             <h3>${cartoon.name}</h3>
@@ -360,7 +364,7 @@ function renderCard(cartoon) {
           <p class="reason">${cartoon.reason}</p>
           <div class="card-actions">
             <button type="button" class="button button--secondary" data-action="toggle" data-id="${cartoon.id}">${isExpanded ? "收起详情" : "展开详情"}</button>
-            <button type="button" class="button button--ghost" data-action="copy" data-id="${cartoon.id}">复制链接</button>
+            ${openButtonHtml}
             <button type="button" class="button button--ghost" data-action="watched" data-id="${cartoon.id}">${isWatched ? "取消已看" : "标记已看"}</button>
           </div>
           <div class="details">
@@ -477,15 +481,10 @@ routeSectionsEl.addEventListener("click", async (event) => {
     return;
   }
 
-  if (action === "copy") {
+  if (action === "open") {
     const cartoon = findCartoon(id);
-    if (!cartoon) return;
-    try {
-      await copyText(getCartoonText(cartoon));
-      showToast("这部动画的链接已复制");
-    } catch {
-      showToast("复制失败，可以手动长按链接复制");
-    }
+    if (!cartoon || !cartoon.links.length) return;
+    window.open(cartoon.links[0].url, "_blank", "noopener,noreferrer");
   }
 });
 
